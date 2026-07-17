@@ -8,7 +8,7 @@ Welcome to my Matplotlib practice repository! This project tracks my progress in
 * **Histograms**: Visualizing data distributions.
 * **Scatter Plots**: Identifying correlations between variables.
 
-## 🛠️ Code Snippets & Basic Examples
+##  Code Snippets & Basic Examples
 
 ### 1. Simple Line Graph
 ```python
