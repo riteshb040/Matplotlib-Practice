@@ -2,7 +2,7 @@
 
 Welcome to my Matplotlib practice repository! This project tracks my progress in turning raw data into clean, readable, and beautiful visual charts and graphs using Python.
 
-## 📈 Core Visualizations Covered
+##  Core Visualizations Covered
 * **Line Plots**: Tracking trends over time.
 * **Bar Charts**: Comparing categorical values.
 * **Histograms**: Visualizing data distributions.
