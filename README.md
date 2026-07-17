@@ -46,4 +46,3 @@ plt.show()
 * [ ] Practice plotting real-world CSV data using Pandas and Matplotlib together.
 
 ---
-*Mapping out my data journey, updated straight from my mobile phone!* 📱
