@@ -40,7 +40,7 @@ plt.ylabel("Percentage")
 plt.show()
 ```
 
-## 🎨 Visualization Goals
+##  Visualization Goals
 * [ ] Master custom styling (colors, gridlines, fonts, and dark modes).
 * [ ] Learn how to create multiple charts side-by-side using `plt.subplots()`.
 * [ ] Practice plotting real-world CSV data using Pandas and Matplotlib together.
